@@ -1,0 +1,6 @@
+{
+  "name": "AI Training Landing Page",
+  "description": "A modern, responsive landing page for online AI training courses, focused on future-proofing careers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
